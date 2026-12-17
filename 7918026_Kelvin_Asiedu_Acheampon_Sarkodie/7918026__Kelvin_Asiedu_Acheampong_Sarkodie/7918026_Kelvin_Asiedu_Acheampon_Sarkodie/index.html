@@ -1,39 +1,124 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <title>7918026</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Character profiles and a comparison of Akaza, Kokushibo, Tanjiro, and Zenitsu.">
+    <title>Demon Slayer Character Profiles | 7918026</title>
     <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <h1>AKAZA </h1>
-    <h2> Autobiography of AKAZA</h2>
-    <h3> Before i start this Autobiography, I'd like you to fill out the form below</h3>
-    <form>
-        <fieldset>
-<legend for="gender">What is your gender?</legend>
-<label><input type="radio" name="gender" >Male</label>
-<br>
-<label><input type="radio" name="gender" >Female</label>
-<br>
-</fieldset>
-<label for="label">Who is stronger</label>
-    <select id="Fullname">
-    <option>AKAZA</option>
-    <option>KOKOSHIBO</option>
-    <option>TANJIRO</option>
-    <option>ZENITSU</option>
-    </select>
-    </form>
-<img id="star" src="akaza.jpg">
-<a href="https://share.google/RrR9LG8ipWQJFNKZ7">Click to know about AKAZA</a>
-<br>
-<img id="star" src="kokoshibo.jpg">
-<a href="https://share.google/5ZusR8kJCX9ao9Wnl"> Click to know about kokoshibo</a>
-<br>
-<img id="star" src="tanjiro.jpg">
-<a href="https://share.google/EEK85n7YOZyKY8vdq">click to know more about tanjiro</a>
-<br>
-<img id="star" src="zenitsu.jpg">
-<a href="https://share.google/cAruWNbPqJj2SsAvv">click to know more about zenitsu</a>
+    <header class="site-header">
+        <div class="container">
+            <p class="eyebrow">Character profiles</p>
+            <h1>Akaza and the Demon Slayer Characters</h1>
+            <p>Explore four characters, read more about each one, and compare the details below.</p>
+        </div>
+    </header>
 
+    <main class="container">
+        <section class="poll" aria-labelledby="poll-title">
+            <h2 id="poll-title">Quick poll</h2>
+            <form method="get">
+                <fieldset>
+                    <legend>What is your gender?</legend>
+                    <label class="choice"><input type="radio" name="gender" value="male"> Male</label>
+                    <label class="choice"><input type="radio" name="gender" value="female"> Female</label>
+                </fieldset>
+                <div class="field">
+                    <label for="strongest">Who do you think is strongest?</label>
+                    <select id="strongest" name="strongest" required>
+                        <option value="" selected disabled>Choose a character</option>
+                        <option value="akaza">Akaza</option>
+                        <option value="kokushibo">Kokushibo</option>
+                        <option value="tanjiro">Tanjiro</option>
+                        <option value="zenitsu">Zenitsu</option>
+                    </select>
+                </div>
+                <button type="submit">Submit answers</button>
+            </form>
+        </section>
+
+        <section class="profiles" aria-labelledby="profiles-title">
+            <h2 id="profiles-title">Meet the characters</h2>
+            <div class="character-grid">
+                <article class="character-card">
+                    <img src="akaza.jpg" alt="Akaza" loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <h3>Akaza</h3>
+                        <a href="https://share.google/RrR9LG8ipWQJFNKZ7">Learn more about Akaza</a>
+                    </div>
+                </article>
+                <article class="character-card">
+                    <img src="kokushibo.jpg" alt="Kokushibo" loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <h3>Kokushibo</h3>
+                        <a href="https://share.google/5ZusR8kJCX9ao9Wnl">Learn more about Kokushibo</a>
+                    </div>
+                </article>
+                <article class="character-card">
+                    <img src="tanjiro.jpg" alt="Tanjiro" loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <h3>Tanjiro</h3>
+                        <a href="https://share.google/EEK85n7YOZyKY8vdq">Learn more about Tanjiro</a>
+                    </div>
+                </article>
+                <article class="character-card">
+                    <img src="zenitsu.jpg" alt="Zenitsu" loading="lazy" decoding="async">
+                    <div class="card-content">
+                        <h3>Zenitsu</h3>
+                        <a href="https://share.google/cAruWNbPqJj2SsAvv">Learn more about Zenitsu</a>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="comparison" aria-labelledby="comparison-title">
+            <h2 id="comparison-title">Character comparison</h2>
+            <div class="table-wrapper">
+                <table>
+                    <caption>Details for the four featured characters</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Name</th>
+                            <th scope="col">Age</th>
+                            <th scope="col">Weakness</th>
+                            <th scope="col">Strength</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Akaza</th>
+                            <td>20</td>
+                            <td>Sunlight</td>
+                            <td>Martial arts</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Kokushibo</th>
+                            <td>1000+</td>
+                            <td>Sunlight</td>
+                            <td>Moon Breathing</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Tanjiro</th>
+                            <td>15</td>
+                            <td>None</td>
+                            <td>Water Breathing</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Zenitsu</th>
+                            <td>16</td>
+                            <td>Fear</td>
+                            <td>Thunder Breathing</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Character information and links are provided for this school project.</p>
+    </footer>
 </body>
+</html>
